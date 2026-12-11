@@ -1,0 +1,4 @@
+|--- pkt3_tcp_window <= 0.4548721
+|   |--- class: 0
+|--- pkt3_tcp_window >  0.4548721
+|   |--- class: 1

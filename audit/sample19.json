@@ -1,0 +1,89 @@
+{
+  "manifest": [
+    {
+      "file": "CIC-DDoS-2019-Benign.pcap",
+      "sha256": "05a8551ff59ac8045f2d8ecc19f19104941b46a255b8a1df0076ecdcc512a3dd",
+      "counts": [
+        [
+          1221,
+          0,
+          1221
+        ],
+        [
+          2265,
+          0,
+          2265
+        ]
+      ]
+    },
+    {
+      "file": "CIC-DDoS-2019-DNS.pcap",
+      "sha256": "692d159fdc03d0b6491a1b31d349cd4868959dca5bcb7be4c061da645defe5b5",
+      "counts": [
+        [
+          228,
+          228,
+          0
+        ],
+        [
+          228,
+          228,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "CIC-DDoS-2019-SynFlood.pcap",
+      "sha256": "45394e0bb329ef1d5d082335f78f4e1487e2192359d592a72206fa0d35b49f94",
+      "counts": [
+        [
+          9367,
+          9367,
+          0
+        ],
+        [
+          9367,
+          9367,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "CIC-DDoS-2019-UDPLag.pcap",
+      "sha256": "cbece8ec8604e89c653828eb0007e5ee6b8dceab1f19d77d7f0850835e824fdf",
+      "counts": [
+        [
+          7351,
+          7351,
+          0
+        ],
+        [
+          7351,
+          7351,
+          0
+        ]
+      ]
+    },
+    {
+      "file": "CIC-DDoS-2019-WebDDoS.pcap",
+      "sha256": "a57eb8e792b72430902c606f6953780c4005053c1e4606085582a7049f8c4aa2",
+      "counts": [
+        [
+          146,
+          146,
+          0
+        ],
+        [
+          202,
+          202,
+          0
+        ]
+      ]
+    }
+  ],
+  "key_overlap": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  }
+}

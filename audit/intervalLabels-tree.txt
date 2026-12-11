@@ -1,0 +1,10 @@
+|--- pkt2_ip_length <= 0.0003052
+|   |--- class: 1
+|--- pkt2_ip_length >  0.0003052
+|   |--- pkt6_tcp_length <= 0.0222092
+|   |   |--- class: 0
+|   |--- pkt6_tcp_length >  0.0222092
+|   |   |--- pkt2_time <= 0.0007830
+|   |   |   |--- class: 1
+|   |   |--- pkt2_time >  0.0007830
+|   |   |   |--- class: 0

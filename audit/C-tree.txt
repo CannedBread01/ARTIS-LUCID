@@ -1,0 +1,16 @@
+|--- pkt1_highest_layer <= 0.0165469
+|   |--- class: 0
+|--- pkt1_highest_layer >  0.0165469
+|   |--- pkt2_time <= 0.0000771
+|   |   |--- class: 1
+|   |--- pkt2_time >  0.0000771
+|   |   |--- pkt6_ip_length <= 0.0129471
+|   |   |   |--- class: 0
+|   |   |--- pkt6_ip_length >  0.0129471
+|   |   |   |--- pkt5_tcp_window <= 0.0043793
+|   |   |   |   |--- class: 1
+|   |   |   |--- pkt5_tcp_window >  0.0043793
+|   |   |   |   |--- pkt19_tcp_ack <= 0.0000006
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- pkt19_tcp_ack >  0.0000006
+|   |   |   |   |   |--- class: 1

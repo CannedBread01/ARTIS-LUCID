@@ -1,0 +1,4 @@
+|--- pkt8_tcp_window <= 0.2517014
+|   |--- class: 0
+|--- pkt8_tcp_window >  0.2517014
+|   |--- class: 1

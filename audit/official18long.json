@@ -1,0 +1,41 @@
+{
+  "manifest": [
+    {
+      "file": "victim-part1.pcap",
+      "sha256": "89dae5b4fe0a7fafa38b370ac96d49d48f78e92c490f29e515e8022ad93d2d4d",
+      "counts": [
+        [
+          222,
+          13,
+          209
+        ],
+        [
+          564,
+          13,
+          551
+        ]
+      ]
+    },
+    {
+      "file": "victim-part2.pcap",
+      "sha256": "f20571a15f116c1f7f257416c38f36390a19463781bc4b4d685705bab6aa49ea",
+      "counts": [
+        [
+          17400,
+          17343,
+          57
+        ],
+        [
+          17476,
+          17363,
+          113
+        ]
+      ]
+    }
+  ],
+  "key_overlap": {
+    "train_val": 1,
+    "train_test": 4,
+    "val_test": 0
+  }
+}

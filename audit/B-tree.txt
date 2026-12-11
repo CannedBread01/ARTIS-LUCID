@@ -1,0 +1,10 @@
+|--- pkt4_time <= 0.0000140
+|   |--- pkt1_highest_layer <= 0.0078835
+|   |   |--- class: 0
+|   |--- pkt1_highest_layer >  0.0078835
+|   |   |--- class: 1
+|--- pkt4_time >  0.0000140
+|   |--- pkt3_udp_length <= 0.0049820
+|   |   |--- class: 0
+|   |--- pkt3_udp_length >  0.0049820
+|   |   |--- class: 1

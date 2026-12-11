@@ -1,0 +1,44 @@
+[
+  {
+    "file": "friday-6800000000.pcap",
+    "endpoint": 30060,
+    "endpoint_in_time": 0,
+    "alternative_in_time": 0
+  },
+  {
+    "file": "friday-7400000000.pcap",
+    "endpoint": 15713,
+    "endpoint_in_time": 15713,
+    "alternative_in_time": 15713
+  },
+  {
+    "file": "friday-8000000000.pcap",
+    "endpoint": 16975,
+    "endpoint_in_time": 16975,
+    "alternative_in_time": 16975
+  },
+  {
+    "file": "friday-8500000000.pcap",
+    "endpoint": 14210,
+    "endpoint_in_time": 14210,
+    "alternative_in_time": 14210
+  },
+  {
+    "file": "victim-part1.pcap",
+    "endpoint": 473699,
+    "endpoint_in_time": 0,
+    "alternative_in_time": 0
+  },
+  {
+    "file": "victim-part2.pcap",
+    "endpoint": 173340,
+    "endpoint_in_time": 173340,
+    "alternative_in_time": 0
+  },
+  {
+    "file": "comparison-host.pcap",
+    "endpoint": 0,
+    "endpoint_in_time": 0,
+    "alternative_in_time": 0
+  }
+]

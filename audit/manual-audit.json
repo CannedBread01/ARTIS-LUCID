@@ -1,0 +1,134 @@
+{
+  "2018 (10)": {
+    "classes": {
+      "0": {
+        "first_ip_length_quartiles": [
+          528.0,
+          528.0,
+          556.0
+        ],
+        "occupied_rows_quartiles": [
+          1.0,
+          1.0,
+          2.0
+        ]
+      },
+      "1": {
+        "first_ip_length_quartiles": [
+          52.0,
+          52.0,
+          52.0
+        ],
+        "occupied_rows_quartiles": [
+          10.0,
+          10.0,
+          10.0
+        ]
+      }
+    },
+    "key_overlap": {
+      "train_val": 1,
+      "train_test": 2,
+      "val_test": 1
+    }
+  },
+  "2019 (10)": {
+    "classes": {
+      "0": {
+        "first_ip_length_quartiles": [
+          52.0,
+          60.0,
+          73.0
+        ],
+        "occupied_rows_quartiles": [
+          4.0,
+          4.0,
+          10.0
+        ]
+      },
+      "1": {
+        "first_ip_length_quartiles": [
+          40.0,
+          40.0,
+          393.0
+        ],
+        "occupied_rows_quartiles": [
+          2.0,
+          2.0,
+          4.0
+        ]
+      }
+    },
+    "key_overlap": {
+      "train_val": 0,
+      "train_test": 0,
+      "val_test": 0
+    }
+  },
+  "2017 (100)": {
+    "classes": {
+      "0": {
+        "first_ip_length_quartiles": [
+          52.0,
+          60.0,
+          68.0
+        ],
+        "occupied_rows_quartiles": [
+          3.0,
+          4.0,
+          4.0
+        ]
+      },
+      "1": {
+        "first_ip_length_quartiles": [
+          40.0,
+          52.0,
+          52.0
+        ],
+        "occupied_rows_quartiles": [
+          1.0,
+          12.0,
+          14.0
+        ]
+      }
+    },
+    "key_overlap": {
+      "train_val": 5,
+      "train_test": 5,
+      "val_test": 0
+    }
+  },
+  "2018 (100)": {
+    "classes": {
+      "0": {
+        "first_ip_length_quartiles": [
+          52.0,
+          528.0,
+          556.0
+        ],
+        "occupied_rows_quartiles": [
+          2.0,
+          3.0,
+          5.0
+        ]
+      },
+      "1": {
+        "first_ip_length_quartiles": [
+          52.0,
+          52.0,
+          52.0
+        ],
+        "occupied_rows_quartiles": [
+          10.0,
+          10.0,
+          10.0
+        ]
+      }
+    },
+    "key_overlap": {
+      "train_val": 1,
+      "train_test": 4,
+      "val_test": 0
+    }
+  }
+}

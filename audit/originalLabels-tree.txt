@@ -1,0 +1,7 @@
+|--- pkt1_highest_layer <= 0.0177045
+|   |--- class: 0
+|--- pkt1_highest_layer >  0.0177045
+|   |--- pkt2_time <= 0.0007612
+|   |   |--- class: 1
+|   |--- pkt2_time >  0.0007612
+|   |   |--- class: 0
