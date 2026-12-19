@@ -1,0 +1,289 @@
+{
+ "ci": {
+  "A": {
+   "internal": {
+    "f1": 0.997,
+    "ci95": [
+     0.991,
+     1.0
+    ]
+   },
+   "transfer": {
+    "f1": 0.013,
+    "ci95": [
+     0.0,
+     0.034
+    ]
+   },
+   "ablated_internal": {
+    "f1": 0.978,
+    "ci95": [
+     0.961,
+     0.992
+    ]
+   },
+   "ablated_transfer": {
+    "f1": 0.198,
+    "ci95": [
+     0.147,
+     0.249
+    ]
+   }
+  },
+  "B": {
+   "internal": {
+    "f1": 0.985,
+    "ci95": [
+     0.973,
+     0.994
+    ]
+   },
+   "transfer": {
+    "f1": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "recall_upper95": 0.0166
+   },
+   "ablated_internal": {
+    "f1": 0.985,
+    "ci95": [
+     0.973,
+     0.994
+    ]
+   },
+   "ablated_transfer": {
+    "f1": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "recall_upper95": 0.0166
+   }
+  },
+  "C": {
+   "internal": {
+    "f1": 0.976,
+    "ci95": [
+     0.958,
+     0.991
+    ]
+   },
+   "transfer": {
+    "f1": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "recall_upper95": 0.0487
+   },
+   "ablated_internal": {
+    "f1": 0.994,
+    "ci95": [
+     0.984,
+     1.0
+    ]
+   },
+   "ablated_transfer": {
+    "f1": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "recall_upper95": 0.0487
+   }
+  },
+  "D": {
+   "internal": {
+    "f1": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ]
+   },
+   "transfer": {
+    "f1": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "recall_upper95": 0.0181
+   },
+   "ablated_internal": {
+    "f1": 0.896,
+    "ci95": [
+     0.835,
+     0.947
+    ]
+   },
+   "ablated_transfer": {
+    "f1": 0.724,
+    "ci95": [
+     0.664,
+     0.778
+    ]
+   }
+  },
+  "combined_seed1": {
+   "2017": {
+    "f1": 0.985,
+    "ci95": [
+     0.968,
+     0.997
+    ]
+   },
+   "2018": {
+    "f1": 0.997,
+    "ci95": [
+     0.991,
+     1.0
+    ]
+   },
+   "2019": {
+    "f1": 0.998,
+    "ci95": [
+     0.994,
+     1.0
+    ]
+   },
+   "overall": {
+    "f1": 0.995,
+    "ci95": [
+     0.99,
+     0.998
+    ]
+   }
+  },
+  "leave_one_out": {
+   "2017": {
+    "f1": 0.265,
+    "ci95": [
+     0.186,
+     0.34
+    ]
+   },
+   "2018": {
+    "f1": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "recall_upper95": 0.0166
+   },
+   "2019": {
+    "f1": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "recall_upper95": 0.0115
+   }
+  }
+ },
+ "seeds": {
+  "A": {
+   "seed1_saved_tree": "|--- pkt3_tcp_window <= 0.4548721",
+   "7": {
+    "first_split": "pkt3_tcp_window",
+    "leaves": 2,
+    "top_families": [
+     "tcp_window",
+     "ip_length"
+    ],
+    "agreement": 0.993
+   },
+   "23": {
+    "first_split": "pkt3_tcp_window",
+    "leaves": 2,
+    "top_families": [
+     "tcp_window",
+     "ip_length"
+    ],
+    "agreement": 1.0
+   }
+  },
+  "B": {
+   "seed1_saved_tree": "|--- pkt4_time <= 0.0000140",
+   "7": {
+    "first_split": "pkt4_time",
+    "leaves": 4,
+    "top_families": [
+     "time",
+     "udp_length"
+    ],
+    "agreement": 0.987
+   },
+   "23": {
+    "first_split": "pkt4_time",
+    "leaves": 4,
+    "top_families": [
+     "time",
+     "udp_length"
+    ],
+    "agreement": 0.987
+   }
+  },
+  "C": {
+   "seed1_saved_tree": "|--- pkt1_highest_layer <= 0.0165469",
+   "7": {
+    "first_split": "pkt1_highest_layer",
+    "leaves": 3,
+    "top_families": [
+     "highest_layer",
+     "time"
+    ],
+    "agreement": 0.971
+   },
+   "23": {
+    "first_split": "pkt1_highest_layer",
+    "leaves": 4,
+    "top_families": [
+     "highest_layer",
+     "time"
+    ],
+    "agreement": 0.965
+   }
+  },
+  "D": {
+   "seed1_saved_tree": "|--- pkt8_tcp_window <= 0.2517014",
+   "7": {
+    "first_split": "pkt8_tcp_window",
+    "leaves": 2,
+    "top_families": [
+     "tcp_window",
+     "tcp_flags"
+    ],
+    "agreement": 1.0
+   },
+   "23": {
+    "first_split": "pkt8_tcp_window",
+    "leaves": 2,
+    "top_families": [
+     "tcp_window"
+    ],
+    "agreement": 1.0
+   }
+  },
+  "combined": {
+   "7": {
+    "first_split": "pkt2_tcp_window",
+    "leaves": 9,
+    "top_families": [
+     "tcp_window",
+     "ip_length"
+    ],
+    "agreement": 0.987
+   },
+   "23": {
+    "first_split": "pkt2_tcp_window",
+    "leaves": 9,
+    "top_families": [
+     "tcp_window",
+     "ip_length"
+    ],
+    "agreement": 0.986
+   }
+  }
+ }
+}

@@ -22,5 +22,14 @@ Outputs: `combined_results.json` (all numbers) and `combined-tree.txt` (TRUSTEE'
 - TRUSTEE on the combined model: 9 leaves, depth 4, agreement 98.6%; main features TCP window, IP length,
   time. Leaves mostly hold one source (e.g. one attack leaf: 121 of 122 test samples from 2019).
 
+## Robustness checks (`robustness.py`, output `robustness_results.json`)
+
+- 95% bootstrap confidence intervals for every F1: own-dataset lower bounds >= 0.958 (A-D) and >= 0.968
+  (combined, per source). Where 0 attacks were found on another dataset, the 95% upper bound on the
+  detection rate is 1.2-4.9%.
+- TRUSTEE across seeds 1/7/23: for A, B, C, D and the combined model the first split is always the same
+  field of the same packet (pkt3_tcp_window, pkt4_time, pkt1_highest_layer, pkt8_tcp_window, pkt2_tcp_window),
+  agreement 96.5-100%.
+
 Takeaway: the high combined score comes from learning each source's own patterns; it does not transfer
 to a source left out of training. Limit: our mix uses CIC-DDoS2019 instead of ISCX2012 (not obtainable).
