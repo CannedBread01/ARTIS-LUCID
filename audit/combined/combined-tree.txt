@@ -1,0 +1,25 @@
+|--- pkt2_tcp_window <= 0.0856400
+|   |--- pkt2_udp_length <= 0.0048599
+|   |   |--- pkt1_ip_length <= 0.0006180
+|   |   |   |--- pkt2_ip_length <= 0.0003052
+|   |   |   |   |--- class: 1
+|   |   |   |--- pkt2_ip_length >  0.0003052
+|   |   |   |   |--- class: 0
+|   |   |--- pkt1_ip_length >  0.0006180
+|   |   |   |--- class: 0
+|   |--- pkt2_udp_length >  0.0048599
+|   |   |--- pkt1_protocols <= 0.5158691
+|   |   |   |--- class: 0
+|   |   |--- pkt1_protocols >  0.5158691
+|   |   |   |--- class: 1
+|--- pkt2_tcp_window >  0.0856400
+|   |--- pkt3_time <= 0.0014342
+|   |   |--- pkt1_tcp_length <= 0.0000076
+|   |   |   |--- class: 1
+|   |   |--- pkt1_tcp_length >  0.0000076
+|   |   |   |--- class: 0
+|   |--- pkt3_time >  0.0014342
+|   |   |--- pkt4_protocols <= 0.1447754
+|   |   |   |--- class: 0
+|   |   |--- pkt4_protocols >  0.1447754
+|   |   |   |--- class: 1
